@@ -1,0 +1,33 @@
+name: Tarea
+description: Una unidad de trabajo del proyecto
+title: "[Tarea] "
+labels: ["tarea"]
+body:
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción
+      description: ¿Qué hay que hacer y para qué?
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de aceptación
+      description: Lista de condiciones para dar la tarea por terminada.
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: etapa
+    attributes:
+      label: Etapa de la cátedra
+      options: [Requerimientos, Desarrollo, Ensayos, Defensa, Otra]
+    validations:
+      required: true
+  - type: checkboxes
+    id: accesibilidad
+    attributes:
+      label: Accesibilidad
+      options:
+        - label: Revisé si esta tarea tiene impacto en accesibilidad
